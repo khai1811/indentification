@@ -15,14 +15,14 @@
 
 ## Cách 2: dùng Kaggle CLI
 
-Đăng nhập bằng `kaggle auth login`. Thay `YOUR_USERNAME` trong `source/dataset-metadata.json`
-và `kernel-metadata.json`, thay `OWNER` bằng tài khoản sở hữu dataset `ship-hull-detection`.
+Đăng nhập bằng `kaggle auth login` với tài khoản `khimchng`. Dùng tài khoản khác thì đổi tên này
+trong `source/dataset-metadata.json`, `kernel-metadata.json` và notebook.
 
 ```bash
 python kaggle/pack_source.py
-kaggle datasets create -p kaggle/source
+kaggle datasets create -p kaggle/source   # chỉ lần đầu
 kaggle kernels push -p kaggle
-kaggle kernels output YOUR_USERNAME/hull-damage-detection -p kaggle/output
+kaggle kernels output khimchng/hull-damage-detection -p kaggle/output
 ```
 
 ## Khi sửa code trong `src/`
