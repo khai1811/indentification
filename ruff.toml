@@ -1,0 +1,7 @@
+line-length = 120
+target-version = "py310"
+src = ["src"]
+
+[lint]
+# PLC0415: imports must be at the top of the file
+select = ["E", "W", "F", "I", "N", "UP", "B", "C90", "SIM", "RET", "PL", "PTH"]

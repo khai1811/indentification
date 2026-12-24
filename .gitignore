@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Data, weights and run outputs
+data/*
+!data/raw/
+data/raw/*
+!data/raw/images/
+!data/raw/labels/
+data/raw/images/*
+data/raw/labels/*
+!.gitkeep
+runs/
+*.pt
+*.onnx
+kaggle/output/
+kaggle/source/*.zip
